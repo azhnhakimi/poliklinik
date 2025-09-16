@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+:root {
+  --background-color: #fff5e7;
+  --primary-color: #366bbb;
+  --secondary-color: #00b9ef;
+  --contrast-color: #173055;
+}
+
+#root {
+  padding: 0;
+  margin: 0;
+  width: 100%;
+  height: 100vh;
+  background-color: white;
+  color: black;
+}
+
+input:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0px 1000px white inset; /* sets background to white */
+  -webkit-text-fill-color: #000; /* sets text color */
+  transition: background-color 5000s ease-in-out 0s; /* prevents flicker */
+}
